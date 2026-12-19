@@ -5,15 +5,14 @@ A web application about the **English Premier League**: league table, fixtures, 
 - **Assignment 1** - plain Node.js server (`http`, `fs`, `path`).
 - **Assignment 2** (this version) - the same project rewritten with **Express** (middleware, routes + controllers, contact form saved to JSON).
 
-Repository: https://github.com/YOUR-USERNAME/premier-pulse
+Repository: https://github.com/kajratsungat6-afk/web2-assignment2.git
 
 ## Team
 
 | Full name | Group | Contribution |
 |-----------|-------|--------------|
-| Student One | IT-0000 | e.g. app.js, middleware, README |
-| Student Two | IT-0000 | e.g. routes and controllers, search and item pages |
-| Student Three | IT-0000 | e.g. contact form, validation, saving to JSON, CSS |
+| Kairat Sungat | IT-0000 | app.js, middleware, README,  routes and controllers, search and item pages, contact form, validation, saving to JSON, CSS |
+
 
 ## Install and run
 
@@ -66,6 +65,4 @@ premier-pulse/
 └── README.md
 ```
 
-## Use of AI tools
 
-AI assistant (Claude) was used for brainstorming the topic and generating the first draft of the code and page texts. The team reviewed, tested and adapted the code, and every member can explain and modify it at the defense.
