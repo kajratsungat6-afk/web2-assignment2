@@ -11,7 +11,7 @@ Repository: https://github.com/kajratsungat6-afk/web2-assignment2.git
 
 | Full name | Group | Contribution |
 |-----------|-------|--------------|
-| Kairat Sungat | IT-0000 | app.js, middleware, README,  routes and controllers, search and item pages, contact form, validation, saving to JSON, CSS |
+| Kairat Sungat | IT-2511 | app.js, middleware, README,  routes and controllers, search and item pages, contact form, validation, saving to JSON, CSS |
 
 
 ## Install and run
