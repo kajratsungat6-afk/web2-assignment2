@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Premier Pulse</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="/">Premier<span>Pulse</span></a>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/about">About</a>
+      <a href="/contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="tag">English Premier League</p>
+      <h1>Premier Pulse</h1>
+      <p class="lead">Your live hub for the Premier League: table, fixtures, clubs and top scorers in one place.</p>
+      <a class="btn" href="/about">About the project</a>
+    </section>
+
+    <section class="card">
+      <h2>Project description</h2>
+      <p>Premier Pulse is a web application about the English Premier League. Fans will be able to follow the league standings, upcoming matches, club profiles and player statistics. The server is built with Express and follows an MVC-style structure with routes and controllers.</p>
+    </section>
+
+    <section class="card">
+      <h2>Team</h2>
+      <ul>
+        <li>Kairat Sungat &mdash; group IT-2511</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Planned features</h2>
+      <div class="grid">
+        <div class="feature"><h3>League table</h3><p>Points, wins, draws, losses and goal difference for all 20 clubs.</p></div>
+        <div class="feature"><h3>Fixtures &amp; results</h3><p>Matchweek schedule with scores and filters by club.</p></div>
+        <div class="feature"><h3>Club pages</h3><p>Stadium, manager, squad and recent form for each team.</p></div>
+        <div class="feature"><h3>Top scorers</h3><p>Golden Boot race, assists and clean sheets ranking.</p></div>
+        <div class="feature"><h3>REST API</h3><p>JSON endpoints for clubs, players and matches.</p></div>
+        <div class="feature"><h3>Accounts &amp; favourites</h3><p>Sign in with JWT and follow your favourite club.</p></div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Try it</h2>
+      <p>Search for a club (query parameter <code>q</code>) or open an item page (route parameter <code>id</code>).</p>
+      <form class="inline-form" action="/search" method="GET">
+        <input type="text" name="q" placeholder="e.g. Arsenal">
+        <button type="submit">Search</button>
+      </form>
+      <p class="links">Examples: <a href="/item/1">/item/1</a> &middot; <a href="/item/arsenal">/item/arsenal</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Premier Pulse &middot; WT2 Backend, Assignment 2 &middot; Astana IT University</p>
+  </footer>
+</body>
+</html>

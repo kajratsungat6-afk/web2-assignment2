@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Search | Premier Pulse</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="/">Premier<span>Pulse</span></a>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/about">About</a>
+      <a href="/contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="card">
+      <h1>Search results</h1>
+      <p>You searched for: <strong>{{q}}</strong></p>
+      <p class="muted">The search itself will be connected to a database in a later assignment.</p>
+      <form class="inline-form" action="/search" method="GET">
+        <input type="text" name="q" placeholder="Search again">
+        <button type="submit">Search</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Premier Pulse &middot; WT2 Backend, Assignment 2 &middot; Astana IT University</p>
+  </footer>
+</body>
+</html>

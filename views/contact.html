@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Premier Pulse</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="/">Premier<span>Pulse</span></a>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/about">About</a>
+      <a href="/contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="card">
+      <h1>Contact us</h1>
+      <p>Questions, ideas or bugs? Send us a message using the form.</p>
+      <form class="contact-form" action="/contact" method="POST">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" placeholder="Your name">
+
+        <label for="email">Email</label>
+        <input type="text" id="email" name="email" placeholder="you@example.com">
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="Your message"></textarea>
+
+        <button type="submit">Send message</button>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>Team contacts</h2>
+      <table>
+        <thead>
+          <tr><th>Name</th><th>Email</th><th>GitHub</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Student One</td>
+            <td>kajratsungat6@gmail.com</td>
+            <td>kajratsungat6-afk</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Premier Pulse &middot; WT2 Backend, Assignment 2 &middot; Astana IT University</p>
+  </footer>
+</body>
+</html>

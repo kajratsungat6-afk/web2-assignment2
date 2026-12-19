@@ -1,0 +1,14 @@
+{
+  "name": "premier-pulse",
+  "version": "2.0.0",
+  "description": "Premier Pulse - an English Premier League hub built with Express.",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "keywords": ["node", "express", "premier-league", "football"],
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
